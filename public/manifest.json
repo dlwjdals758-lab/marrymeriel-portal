@@ -1,15 +1,9 @@
 {
-  "name": "메리메리엘 현장 관리",
+  "name": "메리메리엘 포털",
   "short_name": "메리메리엘",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FAF6F0",
   "theme_color": "#5E4B3A",
-  "icons": [
-    {
-      "src": "/vite.svg",
-      "sizes": "192x192",
-      "type": "image/svg+xml"
-    }
-  ]
+  "icons": []
 }
