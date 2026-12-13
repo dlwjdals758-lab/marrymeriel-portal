@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-ivory text-ink; font-family: 'Noto Sans KR', sans-serif; }
+}
+@layer components {
+  .card { @apply bg-white border border-line rounded-2xl; }
+  .lbl { @apply block text-sm font-bold text-ink mb-1.5; }
+  .inp { @apply w-full h-12 border-[1.5px] border-[#D8C9B3] rounded-xl px-3 text-base bg-white text-ink; }
+  .chip { @apply h-12 flex-1 border-[1.5px] border-[#D8C9B3] rounded-xl bg-white font-bold text-ink; }
+  .chip-on { @apply bg-brown border-brown text-white; }
+  .cnt { @apply w-14 h-14 rounded-xl border-[1.5px] border-[#D8C9B3] bg-sand text-brown text-3xl font-bold; }
+  .btn { @apply h-11 px-4 rounded-xl border-[1.5px] border-brown bg-white text-brown font-bold text-sm disabled:opacity-40; }
+  .btn-p { @apply bg-brown text-white; }
+  .btn-xl { @apply h-16 w-full rounded-2xl bg-brown text-white text-xl font-extrabold disabled:opacity-50; }
+  .tag { @apply inline-block px-3 py-0.5 rounded-full text-xs font-bold bg-[#E9DCC6] text-[#4E2E17]; }
+  .tag-w { @apply bg-[#F3E2B8] text-[#6B4A00]; }
+  .tag-g { @apply bg-[#E3F6EC] text-[#0B6B3A]; }
+}
