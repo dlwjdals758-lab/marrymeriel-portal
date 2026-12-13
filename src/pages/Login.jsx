@@ -319,7 +319,7 @@ export default function Login() {
           >
             <h2 className="text-base font-bold text-brown">공유 비밀번호 설정 (6자리)</h2>
             <p className="text-xs text-stone-600 leading-relaxed">
-              DKS초기 비밀번호(123456)로 로그인하셨습니다. 신랑·신부·혼주·가족이 함께 사용할 숫자 6자리 비밀번호로 변경해 주세요.
+              초기 비밀번호(123456)로 로그인하셨습니다. 신랑·신부·혼주·가족이 함께 사용할 숫자 6자리 비밀번호로 변경해 주세요.
             </p>
             <input
               type="password"
